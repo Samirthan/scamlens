@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ScamLens</title>
+  <meta name="description" content="Check suspicious SMS and WhatsApp messages in Sinhala, Tamil and English. Runs fully in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo" aria-hidden="true">◎</span> ScamLens</div>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="en" class="lang active">English</button>
+      <button data-lang="si" class="lang">සිංහල</button>
+      <button data-lang="ta" class="lang">தமிழ்</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 id="t-title">Is this message a scam?</h1>
+      <p id="t-sub" class="sub"></p>
+    </section>
+
+    <section class="card input-card">
+      <textarea id="msg" rows="6" spellcheck="false" aria-label="Message to check"></textarea>
+      <div class="actions">
+        <button id="check" class="primary"></button>
+        <button id="clear" class="ghost"></button>
+        <span id="t-try" class="try-label"></span>
+        <div id="samples" class="samples"></div>
+      </div>
+      <p id="t-privacy" class="privacy"></p>
+    </section>
+
+    <section id="result" class="card result hidden" aria-live="polite">
+      <div class="verdict-row">
+        <div class="meter" id="meter" aria-hidden="true"><span id="meter-num">0</span></div>
+        <div>
+          <div class="kicker" id="t-score"></div>
+          <h2 id="verdict"></h2>
+          <p id="verdict-note" class="note"></p>
+        </div>
+      </div>
+
+      <h3 id="t-highlight"></h3>
+      <div id="highlighted" class="highlighted"></div>
+
+      <div id="flags-wrap">
+        <h3 id="t-flags"></h3>
+        <ul id="flags" class="flags"></ul>
+      </div>
+
+      <div id="links-wrap">
+        <h3 id="t-links"></h3>
+        <ul id="links" class="links"></ul>
+      </div>
+
+      <div id="advice-wrap">
+        <h3 id="t-advice"></h3>
+        <ol id="advice" class="advice"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p id="t-foot"></p>
+  </footer>
+
+  <script src="rules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
