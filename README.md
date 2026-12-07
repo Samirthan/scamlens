@@ -4,6 +4,8 @@ Check suspicious SMS and WhatsApp messages in **Sinhala, Tamil and English**. Sc
 
 Everything runs in the browser. Messages are never sent to a server.
 
+Demo video: [demo/demo.mp4](demo/demo.mp4)
+
 Built for GenHacks 2026 (track: AI, Agentic Systems, Cybersecurity, and Dev Tools).
 
 ## Why
@@ -78,6 +80,12 @@ Each signal has a weight (for example OTP request 35, look-alike domain 35, urge
 - Transliterated Sinhala/Tamil support
 - WhatsApp bot and mobile-friendly install (PWA)
 - Community-reported scam patterns
+
+## Team
+
+- J. Samirthan
+- Jasotharan Gaginth
+- Vidurshanan
 
 ## License
 

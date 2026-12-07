@@ -60,7 +60,7 @@ Good scam detection is mostly about combinations of weak signals, and clear expl
 - Community-reported scam patterns
 - Review of all translations by native speakers
 
-*Built solo during GenHacks 2026.*
+*Built by J. Samirthan, Jasotharan Gaginth and Vidurshanan during GenHacks 2026.*
 ```
 
 ## Project media: suggested images (in /screenshots)

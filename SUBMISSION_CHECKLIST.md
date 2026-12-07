@@ -2,6 +2,11 @@
 
 Deadline: **Dec 26, 2026, 5:00 PM EST** = **Dec 27, 2026, 3:30 AM Sri Lanka time**. Late submissions are not judged. Aim to submit by Dec 24.
 
+## Team: add Jasotharan Gaginth and Vidurshanan
+- [ ] Devpost > Manage team > invite both by email or Devpost username. They must accept the invite (they need Devpost accounts and must register for GenHacks)
+- [ ] GitHub repo > Settings > Collaborators > Add people (so their commits and names show on the repo)
+- [ ] Each member should really contribute (code, testing, translations, demo) and appear in the commit history
+
 ## Do these yourself (I cannot do them for you)
 - [ ] 1. Create a public GitHub repo named `scamlens` and push this folder
 - [ ] 2. Turn on GitHub Pages (Settings > Pages > main branch) or drag the folder to Netlify Drop. Open the live URL and test all three sample messages

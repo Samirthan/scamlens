@@ -335,9 +335,20 @@
       lang,
       flags,
       urls,
-      ranges: mergeRanges(ranges),
+      ranges: extendToLetterEnd(mergeRanges(ranges), text),
       hasUrl,
     };
+  }
+
+  // Never end a highlight in the middle of a Sinhala/Tamil letter:
+  // pull in any following combining vowel signs or marks.
+  function extendToLetterEnd(ranges, text) {
+    const mark = /^[஀-௿඀-෿]$/u;
+    const combining = /\p{M}/u;
+    for (const r of ranges) {
+      while (r.end < text.length && combining.test(text[r.end]) && mark.test(text[r.end])) r.end++;
+    }
+    return ranges;
   }
 
   // Resolve overlapping highlight ranges (earlier start wins, link beats text)
